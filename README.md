@@ -20,12 +20,14 @@ git clone https://github.com/monikasingh8/Monika_pizzaria.git
 cd Monika_pizzaria
 
 Install dependencies
-npm install
+npm install in client
+npm intsall in server
 
 
 Create .env files in server & client (fill from .env.sample)
 Start development
-npm run dev
+npm run dev in client
+node index.js in server
 
 ## 👩 Author
 **Monika Singh**  
