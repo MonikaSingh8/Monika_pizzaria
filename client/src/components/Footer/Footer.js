@@ -22,7 +22,7 @@ function FollowMe() {
             <div className='footer__followme mt-5'>
                 <div className='text-white mb-3'>
                     Developed & Designed by <span>
-                        <a className='text-amber-400' rel="noreferrer" target='_blank' href="public/monika_pizzaria.png">
+                        <a className='text-amber-400' rel="noreferrer" target='_blank' href="client/public/monika_pizzaria.png">
                             monikasingh
                         </a>
                     </span>
